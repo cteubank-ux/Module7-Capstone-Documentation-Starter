@@ -1,0 +1,102 @@
+:root{
+	--ares: #da3731; 
+	--tronblue: #00e5ff; 
+	--tronblack:  rgba(0, 0, 0, 0.7); 
+    --dark: #000000;
+    --tronyellow: #deec0d; 
+	
+
+	--body-fonts:'TronFont';
+	--box-shadow-sm: -3px 3px 7px var(--med-gray);
+	--box-shadow-lg: -6px 6px 10px var(--med-gray);
+	--filter-shadow-sm: drop-shadow(-3px 3px 7px var(--med-gray));
+	--filter-shadow-lg: drop-shadow(-6px 6px 10px var(--med-gray));
+}
+
+@font-face {
+        font-family: 'TronFont'; 
+        src: url('Fonts/tron-font/TronFont.ttf') format('ttf');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+header, footer{
+ 	display: flex;
+  	gap: 1rem;
+  	justify-content: center;
+  	align-items: center; 
+	position: sticky;
+  	top: 0;
+  	z-index: 2;
+	border-radius: 0 0 8px 8px;
+	padding: 2rem 0;
+}
+
+
+body {
+  background-image: url('Images/Grid-Background.webp');
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  background-position: center center; 
+  background-attachment: fixed; 
+}
+
+.container {
+    font-family: 'TronFont';
+    text-shadow: 0 0 10px #7DFDFE, 0 0 20px #7DFDFE, 0 0 30px #7DFDFE;
+    text-align: center;
+    padding: 40px;
+    border: 2px solid #00e5ff; 
+    box-shadow: 0 0 20px #00e5ff; 
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.7); 
+}
+
+h1 {
+    font-family: 'TronFont';
+    text-shadow: 0 0 10px #7DFDFE, 0 0 20px #7DFDFE, 0 0 30px #7DFDFE;
+    color: #da3731; 
+    text-shadow: 0 0 10px #da3731;  
+}
+
+h2 {
+    font-family: 'TronFont';
+    text-shadow: 0 0 10px  #deec0d; 0 0 20px #7DFDFE, 0 0 30px  #deec0d;
+    color: #deec0d;
+    text-shadow: 0 0 10px  #deec0d; 
+    
+}
+
+p {
+    font-family: 'TronFont';
+    text-shadow: 0 0 10px #7DFDFE, 0 0 20px #7DFDFE, 0 0 30px #7DFDFE;
+    color: #a0f0ff; 
+    margin-bottom: 30px;
+}
+
+
+.tron-button {
+    background-color: #00e5ff; 
+    color: #000000;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 0 10px #00e5ff; 
+}
+
+
+.tron-button:hover {
+    background-color:#da3731;
+    box-shadow: 0 0 15px #da3731;
+}
+
+
+iframe {
+  display: block;
+  margin-left: auto; 
+  margin-right: 0;
+  width: 50%; 
+}
