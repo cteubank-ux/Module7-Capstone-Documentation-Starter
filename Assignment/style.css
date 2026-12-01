@@ -6,7 +6,7 @@
     --tronyellow: #deec0d; 
 	
 
-	--body-fonts:'TronFont';
+	--body-fonts: 'TR2N';
 	--box-shadow-sm: -3px 3px 7px var(--med-gray);
 	--box-shadow-lg: -6px 6px 10px var(--med-gray);
 	--filter-shadow-sm: drop-shadow(-3px 3px 7px var(--med-gray));
@@ -14,11 +14,12 @@
 }
 
 @font-face {
-        font-family: 'TronFont'; 
-        src: url('Fonts/tron-font/TronFont.ttf') format('ttf');
-        font-weight: normal;
-        font-style: normal;
-    }
+    font-family: 'TR2N';
+    src: url('Fonts/tr2n/Tr2n.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
 
 header, footer{
  	display: flex;
@@ -39,10 +40,18 @@ body {
   background-repeat: no-repeat; 
   background-position: center center; 
   background-attachment: fixed; 
+  font-family: 'TR2N', Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: 'TR2N', Arial, sans-serif;
 }
 
 .container {
-    font-family: 'TronFont';
+    font-family: var(--body-fonts);
     text-shadow: 0 0 10px #7DFDFE, 0 0 20px #7DFDFE, 0 0 30px #7DFDFE;
     text-align: center;
     padding: 40px;
@@ -53,14 +62,14 @@ body {
 }
 
 h1 {
-    font-family: 'TronFont';
+    font-family: var(--body-fonts);
     text-shadow: 0 0 10px #7DFDFE, 0 0 20px #7DFDFE, 0 0 30px #7DFDFE;
     color: #da3731; 
     text-shadow: 0 0 10px #da3731;  
 }
 
 h2 {
-    font-family: 'TronFont';
+    font-family: var(--body-fonts);;
     text-shadow: 0 0 10px  #deec0d; 0 0 20px #7DFDFE, 0 0 30px  #deec0d;
     color: #deec0d;
     text-shadow: 0 0 10px  #deec0d; 
@@ -68,7 +77,7 @@ h2 {
 }
 
 p {
-    font-family: 'TronFont';
+    font-family: var(--body-fonts);
     text-shadow: 0 0 10px #7DFDFE, 0 0 20px #7DFDFE, 0 0 30px #7DFDFE;
     color: #a0f0ff; 
     margin-bottom: 30px;
@@ -83,7 +92,7 @@ p {
     background-color: var(--tronblack);
     border: 2px solid var(--tronblue);
     text-decoration: none;
-    font-family: inherit;
+    font-family: var(--body-fonts);
     text-align: center;
     cursor: pointer;
     transition: 0.3s ease;
@@ -95,10 +104,3 @@ p {
     box-shadow: 0 0 15px var(--tronblue);
 }
 
-
-iframe {
-  display: block;
-  margin-left: auto; 
-  margin-right: 0;
-  width: 50%; 
-}
