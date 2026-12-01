@@ -35,12 +35,12 @@ header, footer{
 
 
 body {
-  background-image: url('Images/Grid-Background.webp');
-  background-size: cover; 
-  background-repeat: no-repeat; 
-  background-position: center center; 
-  background-attachment: fixed; 
-  font-family: 'TR2N', Arial, sans-serif;
+    background-image: url('Images/Grid-Background.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    font-family: var(--body-fonts), Arial, sans-serif;
 }
 
 button,
