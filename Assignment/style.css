@@ -76,21 +76,23 @@ p {
 
 
 .tron-button {
-    background-color: #00e5ff; 
-    color: #000000;
-    border: none;
-    padding: 12px 25px;
-    font-size: 1.1em;
-    border-radius: 5px;
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    color: var(--tronblue);
+    background-color: var(--tronblack);
+    border: 2px solid var(--tronblue);
+    text-decoration: none;
+    font-family: inherit;
+    text-align: center;
     cursor: pointer;
-    transition: background-color 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 0 10px #00e5ff; 
+    transition: 0.3s ease;
 }
 
-
 .tron-button:hover {
-    background-color:#da3731;
-    box-shadow: 0 0 15px #da3731;
+    color: var(--dark);
+    background-color: var(--tronblue);
+    box-shadow: 0 0 15px var(--tronblue);
 }
 
 
