@@ -26,7 +26,7 @@ header, footer{
   	gap: 1rem;
   	justify-content: center;
   	align-items: center; 
-	position: sticky;
+	position: relative;
   	top: 0;
   	z-index: 2;
 	border-radius: 0 0 8px 8px;
@@ -104,3 +104,76 @@ p {
     box-shadow: 0 0 15px var(--tronblue);
 }
 
+.vehicle {
+    background-color: rgba(0, 0, 0, 0.75);
+    border: 2px solid var(--tronblue);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0 0 12px var(--tronblue);
+}
+
+.vehicle h3 {
+    color: var(--tronblue);
+    text-shadow: 0 0 10px var(--tronblue);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgba(0, 0, 0, 0.85);
+    color: var(--tronblue);
+    text-shadow: 0 0 6px var(--tronblue);
+    border: 2px solid var(--tronblue);
+}
+
+caption {
+    color: var(--tronblue);
+    padding: 10px;
+}
+
+th, td {
+    border: 1px solid var(--tronblue);
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: rgba(0, 229, 255, 0.15);
+}
+
+form {
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 2px solid var(--ares);
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 600px;
+    margin: 20px auto;
+    color: var(--ares);
+    text-shadow: 0 0 6px var(--ares);
+}
+
+form label {
+    display: block;
+    color: var(--ares);
+    margin: 12px 0 6px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    background-color: #111;
+    color: var(--ares);
+    border: 1px solid var(--ares);
+    border-radius: 5px;
+}
+
+form input:focus,
+form select:focus {
+    outline: 2px solid var(--ares);
+    outline-offset: 2px;
+}
