@@ -177,3 +177,35 @@ form select:focus {
     outline: 2px solid var(--ares);
     outline-offset: 2px;
 }
+
+.film-poster {
+    width: 250px;
+    margin: 10px 25px 20px 0;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 2px solid var(--tronblue);
+    border-radius: 10px;
+    box-shadow: 0 0 12px var(--tronblue);
+}
+
+.film-poster img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.film-poster figcaption {
+    color: var(--tronblue);
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.poster-left {
+    float: left;
+}
+
+.poster-right {
+    float: right;
+    margin: 10px 0 20px 25px;
+}
