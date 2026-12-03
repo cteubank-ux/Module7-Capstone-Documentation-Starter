@@ -234,3 +234,8 @@ Replaced with final coding at top of Decision 2
 ### Why was this done
 
 Had three overlapping responsive media queries, and the last one used a 950px breakpoint. At 200% browser zoom, the CSS viewport was still slightly wider than 950px, so the three-column layout stayed active. Coding was changed to not stick to a three column viewpoint at 200% zoom. 
+
+
+### Video
+
+<video controls src="Capstone Code Defense.mp4" title="Title"></video>
