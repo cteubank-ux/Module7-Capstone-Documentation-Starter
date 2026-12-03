@@ -12,3 +12,4 @@ This is a concise evidence template, not a website starter.
 For the Practice checkpoint, complete Sections 1–4 with a working draft, three findings, and at least one repair/retest.
 For the final Deliverable, revise all six sections and include the final URLs and results.
 
+
