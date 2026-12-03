@@ -449,3 +449,38 @@ form select:focus {
         drop-shadow(0 0 5px rgba(0, 229, 255, 0.35))
         drop-shadow(0 0 3px rgba(222, 236, 13, 0.25));
 }
+
+.grid-shapes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 2rem auto;
+}
+
+.grid-shapes span {
+    display: block;
+    width: 55px;
+    height: 55px;
+    clip-path: polygon(
+        50% 0,
+        100% 50%,
+        50% 100%,
+        0 50%
+    );
+}
+
+.shape-blue {
+    background: var(--tronblue);
+    filter: drop-shadow(0 0 8px var(--tronblue));
+}
+
+.shape-yellow {
+    background: var(--tronyellow);
+    filter: drop-shadow(0 0 8px var(--tronyellow));
+}
+
+.shape-red {
+    background: var(--ares);
+    filter: drop-shadow(0 0 8px var(--ares));
+}
