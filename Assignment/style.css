@@ -495,3 +495,28 @@ form select:focus {
         scroll-behavior: auto !important;
     }
 }
+
+@media (max-width: 1100px) {
+    .films-grid,
+    .films-grid.vehicles-grid,
+    .films-grid.characters-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .films-grid .film-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .films-grid .film-poster {
+        width: 100%;
+        max-width: 180px;
+        box-sizing: border-box;
+    }
+
+    .films-grid .film-content p {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
