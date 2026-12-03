@@ -429,3 +429,12 @@ form select:focus {
 .home-page p {
     text-align: center;
 }
+
+.grid-graphic {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 2rem auto;
+    filter: drop-shadow(0 0 8px rgba(0, 229, 255, 0.45));
+}
