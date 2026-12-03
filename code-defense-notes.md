@@ -44,31 +44,6 @@
 4. I tested the navigation links and checked that they could be reached and activated using the keyboard.
 5. The result is a consistent navigation area that visitors can use to move between the pages.
 
-## Decision 2: Responsive Design and CSS
-
-**Code example to add:** The responsive media query in `style.css` that fixed the film poster and vehicle-description overlap.
-
-### What I will explain
-
-- What the layout problem was.
-- What I observed at 200% browser zoom.
-- Why I changed the responsive grid and card layout.
-- How I retested the layout.
-- How the change improved readability and usability.
-
-## Recording Checklist
-
-- [ ] Show the relevant HTML code.
-- [ ] Explain the semantic structure and navigation decision.
-- [ ] Show the responsive CSS code.
-- [ ] Explain the layout problem and repair.
-- [ ] Describe the testing evidence and results.
-- [ ] Keep the recording between 3 and 5 minutes.
-- [ ] Use my own words rather than reading an AI-written script.
-- [ ] Upload the recording and copy its URL.
-- [ ] Add the recording URL to the final capstone PDF.
-
-
 
 ## Decision 2: Responsive Design and CSS
 
