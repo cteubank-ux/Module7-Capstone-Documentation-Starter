@@ -150,11 +150,10 @@
                 <h2>3. Focused Release Check</h2>
 
                 <ul>
-                    <li>
+                   <li>
                         <strong>HTML and CSS validation:</strong>
-                        Not tested yet. The HTML and CSS will be checked
-                        with the W3C validators, and any errors will be
-                        documented and corrected.
+                        Passed. All pages and stylesheets were checked
+                        with the W3C validators.
                     </li>
 
                     <li>
@@ -164,19 +163,17 @@
                         the published website.
                     </li>
 
-                    <li>
-                        <strong>320 CSS pixels and 200% zoom:</strong>
-                        Not tested yet. Each page will be checked at a
-                        320 CSS pixel viewport and at 200% browser zoom
-                        for horizontal scrolling, clipping, and readability.
-                    </li>
+                  <li>
+                    <strong>320 CSS pixels and 200% zoom:</strong>
+                    The navigation was checked at a 320 CSS pixel
+                    viewport and displayed correctly. 200% did not pass and had two sections overlapping. Working on fix.
+                </li>
 
                     <li>
                         <strong>Keyboard and visible focus:</strong>
-                        Not tested yet. All navigation links, form controls,
-                        and interactive elements will be tested using the
-                        keyboard to confirm that focus is visible and
-                        follows a logical order.
+                        Passed for navigation. All navigation links
+                        were reachable using Tab, displayed visible
+                        focus, and could be activated using Enter.
                     </li>
 
                     <li>
@@ -189,10 +186,9 @@
 
                     <li>
                         <strong>Reduced motion and JavaScript unavailable:</strong>
-                        Not tested yet. The website will be checked with
-                        reduced-motion preferences enabled and with
-                        JavaScript disabled to confirm that essential
-                        content and navigation remain usable.
+                        Reduced-motion support was added and tested
+                        successfully using Chrome DevTools. JavaScript-disabled
+                        testing remains to be completed.
                     </li>
 
                     <li>
