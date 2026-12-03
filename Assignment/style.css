@@ -470,14 +470,14 @@ form select:focus {
     );
 }
 
-.shape-blue {
-    background: var(--tronblue);
-    filter: drop-shadow(0 0 8px var(--tronblue));
-}
-
 .shape-yellow {
     background: var(--tronyellow);
     filter: drop-shadow(0 0 8px var(--tronyellow));
+}
+
+.shape-blue {
+    background: var(--tronblue);
+    filter: drop-shadow(0 0 8px var(--tronblue));
 }
 
 .shape-red {
