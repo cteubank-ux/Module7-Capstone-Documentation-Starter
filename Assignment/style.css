@@ -3,9 +3,10 @@
 	--tronblue: #00e5ff; 
 	--tronblack:  rgba(0, 0, 0, 0.7); 
     --dark: #000000;
-    --tronyellow: #deec0d; 
-	
+    --tronyellow: #deec0d;
 
+	
+    --med-gray: #555555;
 	--body-fonts: 'TR2N';
 	--box-shadow-sm: -3px 3px 7px var(--med-gray);
 	--box-shadow-lg: -6px 6px 10px var(--med-gray);
@@ -377,7 +378,6 @@ form select:focus {
     line-height: 1.5;
 }
 
-/* TRON YouTube Video */
 .tron-video {
     max-width: 900px;
     margin: 40px auto;
@@ -483,4 +483,15 @@ form select:focus {
 .shape-red {
     background: var(--ares);
     filter: drop-shadow(0 0 8px var(--ares));
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }
