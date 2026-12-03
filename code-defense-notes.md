@@ -2,7 +2,7 @@
 
 **Project:** TRON: Welcome to the Grid  
 **Repository:** https://github.com/cteubank-ux/Module7-Capstone-Documentation-Starter  
-**Published Website:** https://cteubank-ux.github.io/Module7-Capstone-Documentation-Starter/
+**Published Website:** https://cteubank-ux.github.io/Capstone/
 
 ## Decision 1: Semantic HTML and Navigation
 
